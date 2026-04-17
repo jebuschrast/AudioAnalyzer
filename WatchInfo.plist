@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>This app needs microphone access to analyze audio for BPM and sound level measurements.</string>
+    <key>WKBackgroundModes</key>
+    <array>
+        <string>audio</string>
+    </array>
+    <key>WKSupportsAlwaysOnDisplay</key>
+    <true/>
+</dict>
+</plist>
